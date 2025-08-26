@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "GBRename": {
+      "commandName": "Project",
+      "commandLineArgs": "E:\\Assets\\gba\\common\\games"
+    }
+  }
+}
